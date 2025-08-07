@@ -1,9 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Zustand Task Board / Zustand 任务看板
 
-## Getting Started
+[English](#english) | [中文](#中文)
 
-First, run the development server:
+---
 
+## English
+
+A modern task management application built with Next.js and Zustand, featuring a Kanban-style board with drag-and-drop functionality.
+
+### 📸 Preview
+
+![Application Screenshot](./public/page1.png)
+
+### ✨ Features
+
+- **Kanban Board**: Three-column layout (TODO, IN_PROGRESS, DONE)
+- **Drag & Drop**: Intuitive task movement between columns
+- **Persistent Storage**: Tasks are saved locally using Zustand persistence
+- **Modern UI**: Built with Tailwind CSS and Radix UI components
+- **Dark Theme**: Sleek dark interface with color-coded task status
+- **Responsive Design**: Works seamlessly on desktop and mobile devices
+
+### 🛠️ Tech Stack
+
+- **Framework**: Next.js 15.4.6 with App Router
+- **State Management**: Zustand with persistence middleware
+- **Styling**: Tailwind CSS 4.0
+- **UI Components**: Radix UI primitives
+- **Language**: TypeScript
+- **Theme**: Next-themes for dark mode support
+
+### 🚀 Getting Started
+
+1. **Install dependencies**:
+```bash
+npm install
+```
+
+2. **Run the development server**:
 ```bash
 npm run dev
 # or
@@ -14,23 +48,49 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 中文
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+一个使用 Next.js 和 Zustand 构建的现代任务管理应用，具有看板风格的界面和拖拽功能。
 
-## Learn More
+### 📸 应用预览
 
-To learn more about Next.js, take a look at the following resources:
+![应用截图](./public/page1.png)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### ✨ 功能特性
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **看板界面**: 三列布局（待办、进行中、已完成）
+- **拖拽操作**: 直观的任务拖拽移动功能
+- **持久化存储**: 使用 Zustand 持久化中间件本地保存任务
+- **现代 UI**: 基于 Tailwind CSS 和 Radix UI 组件构建
+- **深色主题**: 优雅的深色界面，任务状态颜色编码
+- **响应式设计**: 在桌面和移动设备上完美运行
 
-## Deploy on Vercel
+### 🛠️ 技术栈
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **框架**: Next.js 15.4.6 with App Router
+- **状态管理**: Zustand 配合持久化中间件
+- **样式**: Tailwind CSS 4.0
+- **UI 组件**: Radix UI 原语组件
+- **语言**: TypeScript
+- **主题**: Next-themes 深色模式支持
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### 🚀 开始使用
+
+1. **安装依赖**:
+```bash
+npm install
+```
+
+2. **启动开发服务器**:
+```bash
+npm run dev
+# 或者
+yarn dev
+# 或者
+pnpm dev
+# 或者
+bun dev
+```
+
